@@ -33,7 +33,7 @@
   },
   "devDependencies": {
     "@effect/eslint-plugin": "0.3.2",
-    "@effect/language-service": "0.87.0",
+    "@effect/language-service": "0.87.1",
     "@eslint-community/eslint-plugin-eslint-comments": "4.7.2",
     "@eslint/js": "10.0.1",
     "@types/node": "22.20.1",
